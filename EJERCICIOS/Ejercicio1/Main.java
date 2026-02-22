@@ -1,4 +1,4 @@
-package EJERCICIOS.Ejercicio1;
+package Ejercicio1;
 import java.time.Instant;
 import java.time.Duration;
 import java.util.*;
